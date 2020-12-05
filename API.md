@@ -6,12 +6,12 @@ response
 {
  [
   {
-    data: <str>,
-    previousHash: <str>,
-    hash: <str>,
-    nonce: <int>,
-    timeStamp: <str>,
-    workProven: <str>,
+    "data": <str>,
+    "previousHash": <str>,
+    "hash": <str>,
+    "nonce": <int>,
+    "timeStamp": <str>,
+    "workProven": <str>,
   },
   ...
  ]    
@@ -47,7 +47,7 @@ response
 ```
 request-body
 {
-  data: <str>
+  "data": <str>
 }
 ```
 ```
@@ -60,7 +60,7 @@ response
      "data": <str>,
      "nonce": <int>,
      "timeStamp": <str>,
-     workProven: <bool>,
+     "workProven": <bool>,
   },
   ...
  ]    
@@ -84,7 +84,7 @@ response
      "data": <str>,
      "nonce": <int>,
      "timeStamp": <int>,
-     workProven: <bool>,
+     "workProven": <bool>,
   },
   ...
  ]    
