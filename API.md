@@ -2,7 +2,7 @@ API Contract
 
 ### GET api/load-blocks
 ```
-response
+response-body
 {
  [
   {
@@ -27,7 +27,7 @@ request-body
 }
 ```
 ```
-response
+response-body
 {
  [
   {
@@ -51,7 +51,7 @@ request-body
 }
 ```
 ```
-response
+response-body
 {
  [
   {
@@ -75,7 +75,7 @@ request-body
 }
 ```
 ```
-response
+response-body
 {
  [
   {
