@@ -6,13 +6,14 @@ response
 {
  [
   {
-    data: "placeholder",
-    previousHash: "0",
-    hash: "osrrtme",
-    nonce: 0,
-          timeStamp: "",
-          workProven: false,
+    data: <str>,
+    previousHash: <str>,
+    hash: <str>,
+    nonce: <int>,
+    timeStamp: <str>,
+    workProven: <str>,
   },
+  ...
  ]    
 }
 ```
@@ -30,14 +31,15 @@ response
 {
  [
   {
-     "previousHash": <str>
-     "hash":<str>
-     "data": <str>
-     "nonce": <int>
-     "timeStamp":"string"
-     workProven: <bool>,
-  }
- ]    
+     "previousHash": <str>,
+     "hash": <str>,
+     "data": <str>,
+     "nonce": <int>,
+     "timeStamp": <str>,
+     "workProven": <bool>,
+  },
+  ... 
+ ]  
 }
 ```
 
@@ -45,7 +47,7 @@ response
 ```
 request-body
 {
-  data:<str>
+  data: <str>
 }
 ```
 ```
@@ -53,13 +55,14 @@ response
 {
  [
   {
-     "previousHash": <str>
-     "hash":<str>
-     "data": <str>
-     "nonce": <int>
-     "timeStamp":"string"
+     "previousHash": <str>,
+     "hash": <str>,
+     "data": <str>,
+     "nonce": <int>,
+     "timeStamp": <str>,
      workProven: <bool>,
-  }
+  },
+  ...
  ]    
 }
 ```
@@ -68,7 +71,7 @@ response
 ```
 request-body
 {
-  "hash":<str>
+  "hash": <str>
 }
 ```
 ```
@@ -76,11 +79,11 @@ response
 {
  [
   {
-     "previousHash": <str>
-     "hash":<str>
-     "data": <str>
-     "nonce": <int>
-     "timeStamp":"string"
+     "previousHash": <str>,
+     "hash": <str>,
+     "data": <str>,
+     "nonce": <int>,
+     "timeStamp": <int>,
      workProven: <bool>,
   },
   ...
