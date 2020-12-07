@@ -21,7 +21,7 @@ response-body
 }
 ```
 
-### PUT /api/update-block
+### PUT /api/update-block/{id}
 ```
 request-body
 {
@@ -38,10 +38,24 @@ request-body
 }
 ```
 
-## PUT /api/mine-block
+## PUT /api/mine-block/{id}
 ```
 request-body
 {
   "hash": <str>
 }
 ```
+
+## PUT /api/chain-update/{id}
+Params: Block targetBlock, String data
+```
+request-body
+{
+  {
+    "id": <long>,
+    "hash": <str>,
+    "parentHash": <str>,
+    "data": <str>,
+    "workProven": <bit>
+  }
+}
