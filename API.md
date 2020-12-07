@@ -6,12 +6,15 @@ response-body
 {
  [
   {
-    "data": <str>,
-    "previousHash": <str>,
+    "id": <long>,
     "hash": <str>,
+    "parentHash": <str>,
+    "data": <str>,
     "nonce": <int>,
+    "workProven": <bit>,
+    "complexity": <str>,
     "timeStamp": <str>,
-    "workProven": <str>,
+    "zeroes": <int>
   },
   ...
  ]    
