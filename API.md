@@ -1,6 +1,6 @@
 API Contract
 
-### GET api/load-blocks
+### GET /api/load-blocks
 ```
 response-body
 {
@@ -26,44 +26,12 @@ request-body
   "hash":<str>
 }
 ```
-```
-response-body
-{
- [
-  {
-     "previousHash": <str>,
-     "hash": <str>,
-     "data": <str>,
-     "nonce": <int>,
-     "timeStamp": <str>,
-     "workProven": <bool>,
-  },
-  ... 
- ]  
-}
-```
 
-### POST api/create-block
+### POST /api/create-block
 ```
 request-body
 {
   "data": <str>
-}
-```
-```
-response-body
-{
- [
-  {
-     "previousHash": <str>,
-     "hash": <str>,
-     "data": <str>,
-     "nonce": <int>,
-     "timeStamp": <str>,
-     "workProven": <bool>,
-  },
-  ...
- ]    
 }
 ```
 
@@ -72,21 +40,5 @@ response-body
 request-body
 {
   "hash": <str>
-}
-```
-```
-response-body
-{
- [
-  {
-     "previousHash": <str>,
-     "hash": <str>,
-     "data": <str>,
-     "nonce": <int>,
-     "timeStamp": <int>,
-     "workProven": <bool>,
-  },
-  ...
- ]    
 }
 ```
