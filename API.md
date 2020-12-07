@@ -27,7 +27,7 @@ request-body
 }
 ```
 
-### POST /api/create-block
+### POST /api/add-block
 ```
 request-body
 {
