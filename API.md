@@ -21,16 +21,6 @@ response-body
 }
 ```
 
-### PUT /api/update-block/{id}
-```
-request-body
-{
-  "data":<str>,
-  "parentHash": <str>,
-  "hash":<str>
-}
-```
-
 ### POST /api/add-block
 ```
 request-body
