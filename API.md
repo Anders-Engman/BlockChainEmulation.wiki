@@ -25,7 +25,8 @@ response-body
 ```
 request-body
 {
-  "data":<str>
+  "data":<str>,
+  "parentHash": <str>,
   "hash":<str>
 }
 ```
@@ -34,7 +35,8 @@ request-body
 ```
 request-body
 {
-  "data": <str>
+  "data": <str>,
+  "parentHash": <str>
 }
 ```
 
@@ -42,7 +44,9 @@ request-body
 ```
 request-body
 {
-  "hash": <str>
+  "data":<str>,
+  "parentHash": <str>,
+  "hash":<str>
 }
 ```
 
@@ -52,10 +56,8 @@ Params: Block targetBlock, String data
 request-body
 {
   {
-    "id": <long>,
     "hash": <str>,
     "parentHash": <str>,
-    "data": <str>,
-    "workProven": <bit>
+    "data": <str>
   }
 }
